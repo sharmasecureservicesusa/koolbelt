@@ -1,15 +1,6 @@
 name: Build & Publish
 
-on:
-    schedule:
-        -   cron: '0 10 * * *' # everyday at 10am
-    push:
-        branches:
-            - '**'
-        tags:
-            - 'v*.*.*'
-    pull_request:
-
+on: workflow_dispatch
 jobs:
     build_and_publish:
         runs-on: ubuntu-latest
