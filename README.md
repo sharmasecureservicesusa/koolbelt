@@ -6,10 +6,10 @@ It is a simple multi stage docker build with the latest versions of the tools.
 
 Currently packaged tools and their versions:
 
-    - **dotcl**: 1.62.0
-    - **helm**: 3.6.2
-    - **kubectl**: 1.21.2
-    - **argocd**: 2.0.0
+    - **dotcl**: 2.0.1
+    - **helm**: 4.3.1
+    - **kubectl**: 
+    - **argocd**: 2.3.0
     - **fluxcd**: 1.20.2
 
 We probably mostly want to use that as a local image on our machine, plugging
